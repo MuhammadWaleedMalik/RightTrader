@@ -4,18 +4,18 @@ import { AuthProvider } from './contexts/AuthContext';
 import { LanguageProvider } from './contexts/LanguageContext';
 import ProtectedRoute from './components/common/ProtectedRoute';
 import Layout from './components/layout/Layout';
-import Dashboard from './pages/dashboard/Dashboard';
-import DashboardHome from './pages/dashboard/DashboardHome';
-import Markets from './pages/dashboard/Markets';
-import Home from './pages/Home';
-import About from './pages/About';
-import Contact from './pages/Contact';
-import Pricing from './pages/Pricing';
-import Login from './pages/auth/Login';
-import Signup from './pages/auth/Signup';
-import Terms from './pages/legal/Terms';
-import Privacy from './pages/legal/Privacy';
-import Cookies from './pages/legal/Cookies';
+import Dashboard from './views/dashboard/Dashboard';
+import DashboardHome from './views/dashboard/DashboardHome';
+import Markets from './views/dashboard/Markets';
+import Home from './views/Home';
+import About from './views/About';
+import Contact from './views/Contact';
+import Pricing from './views/Pricing';
+import Login from './views/auth/Login';
+import Signup from './views/auth/Signup';
+import Terms from './views/legal/Terms';
+import Privacy from './views/legal/Privacy';
+import Cookies from './views/legal/Cookies';
 
 function App() {
   return (

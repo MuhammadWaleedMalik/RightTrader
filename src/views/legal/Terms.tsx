@@ -92,7 +92,7 @@ const Terms: React.FC = () => {
                 If you have any questions about these Terms of Service, please contact us at:
               </p>
               <div className="mt-4 text-gray-700">
-                <p>Email: legal@rightstrade.com</p>
+                <p>Email: usedoil@info.com</p>
                 <p>Phone: +1-800-RIGHTS-TRADE</p>
                 <p>Address: 123 Trading Street, Financial District, NY 10001</p>
               </div>
